@@ -12,3 +12,9 @@ wheels/
 # Source material: guest names/messages and internal policy. Do not publish.
 *.csv
 AirCover*.md
+
+# Program output and test caches
+out/
+.pytest_cache/
+*.log
+.env*
