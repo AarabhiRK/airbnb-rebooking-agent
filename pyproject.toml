@@ -1,0 +1,7 @@
+[project]
+name = "airbnb-rebooking-agent"
+version = "0.1.0"
+description = "Triage agent for guests who could not check in to their stay"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
