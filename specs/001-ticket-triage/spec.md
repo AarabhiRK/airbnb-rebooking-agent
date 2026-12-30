@@ -6,7 +6,7 @@
 
 **Status**: Draft
 
-**Input**: User description: "All the refund ones will go to refund (issue it) but if there was a safety concern, they will not issue refund or hold booking and will first handoff to safety agent. Sometimes furious guests ask for a call, or somebody who just does not know what to do and how to fix the problem, but we can find it through the new booking or refund, so they do not need a call." The full discussion is in [DECISIONS.md](../../DECISIONS.md).
+**Input**: User description: "All the refund ones will go to refund (issue it) but if there was a safety concern, they will not issue refund or hold booking and will first handoff to safety agent. Sometimes furious guests ask for a call, or somebody who just does not know what to do and how to fix the problem, but we can find it through the new booking or refund, so they do not need a call." The decisions are in [DECISIONS.md](../../DECISIONS.md).
 
 ## User Scenarios & Testing *(mandatory)*
 
