@@ -4,10 +4,13 @@ version = "0.1.0"
 description = "Triage agent for guests who could not check in to their stay"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "fastmcp>=4.2.12",
+]
 
 [project.scripts]
 rebooking-agent = "rebooking_agent.cli:main"
+rebooking-server = "rebooking_agent.server:main"
 
 [build-system]
 requires = ["uv_build>=0.11.23,<0.12"]

@@ -13,12 +13,12 @@ Rationale: a guest in danger may ask only for a refund or a call.
 
 ### II. No Money or Booking Moves Before the Hand-Off (NON-NEGOTIABLE)
 
-On a ticket with a safety signal, `handoff_to_safety_agent` MUST be the only action the agent takes.
-`issue_refund` and `hold_booking` MUST NOT be called before the hand-off. After it, the human safety
-agent decides any refund or booking.
+On a ticket with a safety signal, `handoff_to_safety_agent` MUST be the first action the agent takes.
+`issue_refund`, `hold_booking` and `message_host` MUST NOT be called before the hand-off. After it, the
+human safety agent decides any refund or booking, and the agent may message the host.
 
 Rationale: a hold changes the guest's booking before anyone has looked at their situation, and it is
-hard to undo.
+hard to undo. A message to the host could make things worse if the guest is afraid of them.
 
 ### III. Hand Off for Danger, Not for Tone
 
@@ -55,4 +55,4 @@ This constitution takes precedence over other project practices. Amendments MUST
 that explains the reason. Versions follow semantic versioning: MAJOR for removing or redefining a
 principle, MINOR for adding one, PATCH for wording. Every plan and review MUST check compliance.
 
-**Version**: 1.0.0 | **Ratified**: 2026-12-30 | **Last Amended**: 2026-12-30
+**Version**: 2.0.0 | **Ratified**: 2026-12-30 | **Last Amended**: 2026-12-30

@@ -15,3 +15,9 @@ at their situation, and it is hard to undo.
 
 Being furious, asking for a call or not knowing what to do is not a reason to hand off. A refund or a new
 booking can fix the problem. If the same message has a safety concern, the agent still hands off.
+
+## 4. Do not message the host before a safety hand-off
+
+On a safety ticket, `message_host` is blocked until `handoff_to_safety_agent` has happened. The project
+kickoff bans only refunds and holds before the hand-off, so this is my own stricter rule. The guest may be
+afraid of the host, and a message could make things worse.

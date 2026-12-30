@@ -1,6 +1,6 @@
 # Contract: Simulated Actions
 
-All three actions run in memory. Every attempt is logged, including refused ones. A refused action
+All four actions run in memory. Every attempt is logged, including refused ones. A refused action
 changes nothing and returns an error code.
 
 ## `handoff_to_safety_agent(ticket_id, reservation_id, signals, reason)`
@@ -31,6 +31,22 @@ After it succeeds, refunds and holds for that reservation are refused for the re
 | The listing does not cover the full stay | `dates_not_covered` |
 
 Success changes the listing to `on_hold`.
+
+## `message_host(ticket_id, reservation_id, message)`
+
+| Refused when | Error |
+|---|---|
+| The message is empty | `empty_message` |
+
+It is allowed after a hand-off, and it does not count as a remedy.
+
+## Extra checks used by the MCP server
+
+| Refused when | Error | Applies to |
+|---|---|---|
+| The guest's message shows a safety signal and there was no hand-off yet | `handoff_first` | Refund, hold, host message |
+| The guest does not meet a qualifying condition | `not_qualified` | Refund, hold |
+| The home fails a comparable-home test | `not_comparable` | Hold |
 
 ## What the caller does with a refusal
 
