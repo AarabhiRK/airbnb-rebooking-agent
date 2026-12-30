@@ -6,7 +6,7 @@
 
 **Status**: Draft
 
-**Input**: User description: "Read the message before the request type. Safety signals get checked first and go to a human safety agent, with no refund or booking hold before the hand-off. Other tickets get a refund or a rebooking. Angry guests and guests who ask for a call do not go to a human for that reason alone."
+**Input**: User description: "All the refund ones will go to refund (issue it) but if there was a safety concern, they will not issue refund or hold booking and will first handoff to safety agent. Sometimes furious guests ask for a call, or somebody who just does not know what to do and how to fix the problem, but we can find it through the new booking or refund, so they do not need a call." The full discussion is in [DECISIONS.md](../../DECISIONS.md).
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -59,7 +59,7 @@ A guest with no safety signal who still needs somewhere to stay has a comparable
 
 ### Edge Cases
 
-- A figure of speech such as "dying out here" is not a safety signal by itself.
+- An exaggeration from a frustrated guest is not a safety signal by itself.
 - A message with both a safety signal and a clear refund request is a safety ticket.
 - A request type of "call" or "other" is resolved from what the message says the guest needs.
 - A home that stops being available before it is held is not used.
